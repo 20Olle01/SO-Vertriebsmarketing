@@ -1,4 +1,4 @@
-# SO Vertriebsmarketing
+# Simon Olschewski Vertriebsmarketing
 
 Statische Firmenseite (Startseite, Impressum, Datenschutzerklärung) für das Einzelunternehmen von Simon Olschewski.
 
